@@ -1,0 +1,7 @@
+- id: commitcraft
+  name: commitcraft
+  description: Validate commit messages against Conventional Commits
+  entry: commitcraft check --file
+  language: golang
+  stages: [commit-msg]
+  always_run: true
